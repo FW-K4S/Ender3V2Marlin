@@ -1,0 +1,9 @@
+Configurations generator script for the Professional Firmware
+Author: Miguel A. Risco Castillo (c) 2022
+
+-Process MyConfiguration/Configuration.h
+-Process MyConfiguration/Configuration_adv.h
+-Process MyConfiguration/Version.h
+-Process MyConfiguration/platformio.ini
+
+Configuration files correctly generated
